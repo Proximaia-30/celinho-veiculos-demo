@@ -164,6 +164,15 @@ footer small{display:block;max-width:70ch;margin:14px auto 0;font-weight:600;fon
  <div class="cue">Role para acelerar</div>
 </section>
 
+<section class="ride" id="ride">
+ <div class="stage">
+  <div class="bgx" aria-hidden="true"></div>
+  <div class="txt"><h2>Yamaha <em>Lander</em> 250</h2><p>Role e acompanhe a moto cruzando a página.</p></div>
+  <div class="road" aria-hidden="true"></div>
+  <div class="veh" id="veh"><div class="stack"><img class="ly frame" src="img/ride-frame.webp" alt="Yamaha Lander 250 azul" width="1448" height="1086" loading="lazy"><span class="tag">imagem ilustrativa</span></div></div>
+ </div>
+</section>
+
 <section class="more" id="mais"><div class="mw"><span class="mk">Mais opções</span><h2>Veja o estoque e <em>acompanhe a loja</em></h2><p class="ml">A Celinho Veículos divulga o estoque no OLX e as novidades no Instagram.</p><div class="mg">
 <a class="mc" href="https://www.olx.com.br/perfil/celio-e14b90aa" target="_blank" rel="noopener"><b>Estoque no OLX</b><span>Perfil da loja no OLX, indicado na bio do Instagram.</span><i>Abrir</i></a>
 <a class="mc" href="https://www.instagram.com/celinho_veiculos/" target="_blank" rel="noopener"><b>Instagram da loja</b><span>@celinho_veiculos, com compra, venda e troca.</span><i>Abrir</i></a>
@@ -214,7 +223,7 @@ footer small{display:block;max-width:70ch;margin:14px auto 0;font-weight:600;fon
 var red=matchMedia('(prefers-reduced-motion:reduce)').matches;
 setTimeout(function(){var p=document.getElementById('pre');p.classList.add('go');setTimeout(function(){p.classList.add('done')},red?0:1000)},red?0:450);
 var heroB=document.querySelector('.hero .bgx'),hv=document.getElementById('heroveh');
-var DIR=1;
+var DIR=1;var ride=document.getElementById('ride'),veh=document.getElementById('veh'),rb=ride.querySelector('.bgx');
 var gals=[].slice.call(document.querySelectorAll('.gal'));
 function clamp(v,a,b){return v<a?a:(v>b?b:v)}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
@@ -223,7 +232,9 @@ function frame(){
  var y=scrollY,vh=innerHeight;
  if(!red){
   heroB.style.transform='translateY('+(y*.22)+'px)';
-  hv.style.transform='translateY('+(y*-.06)+'px) rotate('+(y*.004*DIR)+'deg)';
+  hv.style.transform='translateY('+(y*-.06)+'px)';
+  var r=ride.getBoundingClientRect(),p=clamp(-r.top/(ride.offsetHeight-vh),0,1),vw=innerWidth,w=veh.offsetWidth,span=vw+w*1.5;
+  veh.style.transform='translate3d('+(-w*0.75+p*span)+'px,0,0)';rb.style.transform='translateX('+(-p*25)+'%)';
   gals.forEach(function(g){var b=g.getBoundingClientRect();
    var pr=clamp((vh-b.top)/(vh+b.height),0,1);
    g.style.transform='translateX('+((pr-.5)*-70)+'px) rotate('+((pr-.5)*2.2)+'deg)'});
