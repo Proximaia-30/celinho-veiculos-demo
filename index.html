@@ -36,7 +36,7 @@ em{font-style:normal;color:var(--a)}
 #pre.go .stripes{animation:sweep 1s cubic-bezier(.7,0,.3,1) forwards}
 @keyframes sweep{0%{opacity:0;transform:translateX(-30%)}20%{opacity:.9}100%{opacity:0;transform:translateX(30%)}}
 #pre img{width:min(300px,64vw);border-radius:50%;animation:pop .7s cubic-bezier(.2,1.4,.4,1) both}
-@keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:scale(1)}}
+@keyframes pop{from{opacity:0}to{opacity:1}}
 #pre.done{opacity:0;pointer-events:none}
 /* header */
 header{position:fixed;top:0;left:0;right:0;z-index:90;display:flex;align-items:center;justify-content:space-between;padding:14px 4vw;background:#0c0a09d9;backdrop-filter:blur(10px);border-bottom:2px solid var(--a)}
@@ -120,6 +120,7 @@ footer .soc svg{width:22px;height:22px;fill:#f97316}
 .more{padding:80px 5vw;background:#141414}.mw{max-width:1100px;margin:auto}.mk{display:block;color:#f97316;font-weight:800;letter-spacing:3px;font-size:12px;text-transform:uppercase;margin-bottom:10px}.more h2{font-size:clamp(26px,5vw,48px);text-transform:uppercase;line-height:1.05}.more h2 em{font-style:normal;color:#f97316}.ml{color:#bbb;margin:10px 0 24px}
 .mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.mc{display:block;background:#1f1f1f;border:1px solid #333;border-radius:18px;padding:22px;color:#fff;text-decoration:none}.mc b{display:block;font-size:19px;margin-bottom:6px}.mc span{display:block;color:#bbb;font-size:15px;line-height:1.5}.mc i{display:inline-block;margin-top:14px;font-style:normal;font-weight:800;color:#141414;background:#f97316;border-radius:999px;padding:9px 18px}
 footer .soc a.ig{width:auto;height:auto;padding:11px 18px;border-radius:999px;background:linear-gradient(45deg,#f09433,#dc2743 55%,#bc1888);color:#fff;font-weight:700;text-decoration:none;display:inline-flex;gap:8px;align-items:center}footer .soc a.ig svg{fill:none;width:20px;height:20px}
+.sua{padding:70px 5vw;background:#1a1a1a;border-top:1px solid #2a2a2a}.sua h2{font-size:clamp(26px,5vw,48px);text-transform:uppercase;line-height:1.05}.sua h2 em{font-style:normal;color:#f97316}.bt2{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0 12px}.mc2{display:inline-block;background:#f97316;color:#141414;font-weight:800;border-radius:999px;padding:13px 24px;text-decoration:none}.mc2.gh{background:transparent;color:#fff;border:1px solid #555}.mn{display:block;color:#888}
 footer small{display:block;max-width:70ch;margin:14px auto 0;font-weight:600;font-size:12px;opacity:.85}
 .wa-fab{position:fixed;right:18px;bottom:18px;z-index:80;width:56px;height:56px;border-radius:50%;background:var(--a);display:grid;place-items:center;box-shadow:0 10px 26px #000a}
 .wa-fab svg{width:28px;height:28px;fill:var(--onacc)}
@@ -185,6 +186,7 @@ footer small{display:block;max-width:70ch;margin:14px auto 0;font-weight:600;fon
 
 
 
+<section class="sua" id="sua-moto"><div class="mw"><span class="mk">Sua moto</span><h2>Quer vender ou <em>trocar a sua?</em></h2><p class="ml">A Celinho Veículos trabalha com compra, venda e troca. Fale com a loja ou passe na Av. Feliciano Sodré, 57, Centro, Niterói.</p><div class="bt2"><a class="mc2" href="https://wa.me/5521967018407?text=Ol%C3%A1%21%20Quero%20vender%20ou%20trocar%20a%20minha%20moto." target="_blank" rel="noopener">Chamar no WhatsApp</a><a class="mc2 gh" href="https://www.google.com/maps/search/?api=1&query=Av.+Feliciano+Sodr%C3%A9+57+Centro+Niter%C3%B3i" target="_blank" rel="noopener">Ver no mapa</a></div><small class="mn">O botão do mapa abre uma busca pelo endereço informado pela loja.</small></div></section>
 <section class="loja" id="loja">
  <div class="big">4 em 1</div>
  <h2>compra · venda · troca · <em>financia</em></h2>
