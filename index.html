@@ -54,7 +54,7 @@ header .btn{padding:9px 18px;font-size:14px}
 .hero .veh{position:relative;margin-top:34px;width:min(760px,92vw);will-change:transform;filter:drop-shadow(0 30px 40px #0009)}
 .hero .veh img{display:block;width:100%}
 /* ride scene */
-.ride{height:340vh;position:relative}
+.ride{height:230vh;position:relative}
 .ride .stage{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;align-items:end}
 .ride .bgx{position:absolute;top:-25%;bottom:-25%;left:-100%;right:-100%;background:repeating-linear-gradient(115deg,transparent 0 130px,#f973161f 130px 175px);will-change:transform}
 .ride .road{position:absolute;left:0;right:0;bottom:16svh;height:3px;background:linear-gradient(90deg,#0000,var(--a),#0000)}
@@ -134,7 +134,7 @@ footer small{display:block;max-width:70ch;margin:14px auto 0;font-weight:600;fon
   .scene:nth-child(even) .gal{order:0}
   footer{padding-bottom:220px}
   #ck{right:14px;bottom:84px}
-  .ride{height:260vh}
+  .ride{height:190vh}
   .ride .veh{width:94vw}
 }
 @media(prefers-reduced-motion:reduce){
@@ -233,8 +233,8 @@ function frame(){
  if(!red){
   heroB.style.transform='translateY('+(y*.22)+'px)';
   hv.style.transform='translateY('+(y*-.06)+'px)';
-  var r=ride.getBoundingClientRect(),p=clamp(-r.top/(ride.offsetHeight-vh),0,1),vw=innerWidth,w=veh.offsetWidth,span=vw+w*1.5;
-  veh.style.transform='translate3d('+(-w*0.75+p*span)+'px,0,0)';rb.style.transform='translateX('+(-p*25)+'%)';
+  var r=ride.getBoundingClientRect(),p=clamp(-r.top/(ride.offsetHeight-vh),0,1),vw=innerWidth,w=veh.offsetWidth,span=vw;
+  veh.style.transform='translate3d('+(-w*0.55+p*span)+'px,0,0)';rb.style.transform='translateX('+(-p*25)+'%)';
   gals.forEach(function(g){var b=g.getBoundingClientRect();
    var pr=clamp((vh-b.top)/(vh+b.height),0,1);
    g.style.transform='translateX('+((pr-.5)*-70)+'px) rotate('+((pr-.5)*2.2)+'deg)'});
